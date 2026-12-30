@@ -45,7 +45,7 @@ th{color:var(--sub);font-weight:600}
 
 <section id="ko" lang="ko">
 <h2>개인정보처리방침</h2>
-<p class="date">시행일: 2026년 12월 21일</p>
+<p class="date">시행일: 2026년 12월 30일</p>
 <p>이 방침은 Joonppa(이하 "개발자")가 만든 Android 앱 WW Weather(World Wide Weather, <code>com.wwa.weather</code>)가 어떤 정보를 어떻게 다루는지 설명합니다.</p>
 <div class="key"><ul>
 <li>회원 가입이 없고, 이름·이메일·전화번호·광고 ID를 수집하지 않습니다.</li>
@@ -55,7 +55,7 @@ th{color:var(--sub);font-weight:600}
 </ul></div>
 
 <h3>1. 위치 정보</h3>
-<p>위치 권한을 허용하면 앱은 기기의 위치(위도·경도)를 다음의 때에 확인합니다.</p>
+<p>위치 권한을 허용하면 앱은 기기의 대략적인 위치(위도·경도, 2km쯤의 오차)를 다음의 때에 확인합니다. 정밀 위치는 요청하지 않습니다.</p>
 <ul>
 <li><strong>앱을 쓰는 동안:</strong> 지금 있는 곳의 날씨를 보여 줄 때.</li>
 <li><strong>앱이 닫혀 있거나 사용 중이 아닐 때(백그라운드):</strong> 홈 화면에 WW Weather 위젯을 놓고 위치 권한을 "항상 허용"으로 고른 경우에만, 위젯을 갱신할 때. 자동 갱신 주기는 앱에서 고를 수 있으며 처음에는 2시간입니다.</li>
@@ -68,7 +68,9 @@ th{color:var(--sub);font-weight:600}
 <thead><tr><th>제공처</th><th>보내는 정보</th><th>목적</th></tr></thead>
 <tbody>
 <tr><td>Open-Meteo</td><td>현재 위치나 고른 도시의 위도·경도, 도시 검색에 입력한 말</td><td>날씨, 대기질, 구름, 도시 검색 (모든 나라)</td></tr>
-<tr><td>기상청 (공공데이터포털)</td><td>위치에 해당하는 예보 격자 번호와 지역 코드</td><td>날씨, 자외선, 꽃가루 (한국)</td></tr>
+<tr><td>기상청 (공공데이터포털)</td><td>위치에 해당하는 예보 격자 번호와 지역 코드</td><td>날씨, 구름, 자외선, 꽃가루 (한국)</td></tr>
+<tr><td>기상청 기상특보 (공공데이터포털)</td><td>없음 (전국의 특보를 한꺼번에 받음)</td><td>발효 중인 기상 특보 (한국)</td></tr>
+<tr><td>기상청 API허브</td><td>없음 (전국의 관측값을 한꺼번에 받음)</td><td>쌓인 눈의 깊이 (한국)</td></tr>
 <tr><td>에어코리아 (공공데이터포털)</td><td>가까운 측정소 이름</td><td>대기질 (한국)</td></tr>
 <tr><td>미국 국립기상청 (NWS)</td><td>위도·경도</td><td>날씨 (미국)</td></tr>
 <tr><td>미국 환경보호청 (EPA)</td><td>가까운 도시와 주 이름</td><td>자외선 (미국)</td></tr>
@@ -112,7 +114,7 @@ th{color:var(--sub);font-weight:600}
 
 <section id="en" lang="en">
 <h2>Privacy Policy</h2>
-<p class="date">Effective date: December 21, 2026</p>
+<p class="date">Effective date: December 30, 2026</p>
 <p>This policy explains how the Android app WW Weather (World Wide Weather, <code>com.wwa.weather</code>), made by Joonppa ("the developer"), handles information.</p>
 <div class="key"><ul>
 <li>There is no sign-up. The app does not collect your name, email address, phone number or advertising ID.</li>
@@ -122,7 +124,7 @@ th{color:var(--sub);font-weight:600}
 </ul></div>
 
 <h3>1. Location data</h3>
-<p>If you allow location access, the app checks your device's location (latitude and longitude) at these times:</p>
+<p>If you allow location access, the app checks your device's approximate location (latitude and longitude, accurate to about 2 km) at these times. It does not request precise location.</p>
 <ul>
 <li><strong>While you use the app:</strong> to show the weather where you are.</li>
 <li><strong>When the app is closed or not in use (in the background):</strong> only if you have placed a WW Weather widget on your home screen and chosen "Allow all the time", when the widget refreshes. You can choose how often it refreshes automatically; the default is every 2 hours.</li>
@@ -135,7 +137,9 @@ th{color:var(--sub);font-weight:600}
 <thead><tr><th>Provider</th><th>What is sent</th><th>Purpose</th></tr></thead>
 <tbody>
 <tr><td>Open-Meteo</td><td>Latitude and longitude of your location or a city you choose; text you type in city search</td><td>Weather, air quality, clouds, city search (all countries)</td></tr>
-<tr><td>Korea Meteorological Administration (data.go.kr)</td><td>Forecast grid number and area code for the location</td><td>Weather, UV, pollen (South Korea)</td></tr>
+<tr><td>Korea Meteorological Administration (data.go.kr)</td><td>Forecast grid number and area code for the location</td><td>Weather, clouds, UV, pollen (South Korea)</td></tr>
+<tr><td>Korea Meteorological Administration, weather alerts (data.go.kr)</td><td>None (alerts for the whole country are downloaded at once)</td><td>Weather alerts in effect (South Korea)</td></tr>
+<tr><td>Korea Meteorological Administration, API Hub</td><td>None (observations for the whole country are downloaded at once)</td><td>Snow depth (South Korea)</td></tr>
 <tr><td>AirKorea (data.go.kr)</td><td>Name of a nearby monitoring station</td><td>Air quality (South Korea)</td></tr>
 <tr><td>US National Weather Service (NWS)</td><td>Latitude and longitude</td><td>Weather (United States)</td></tr>
 <tr><td>US Environmental Protection Agency (EPA)</td><td>Name of a nearby city and its state</td><td>UV index (United States)</td></tr>
